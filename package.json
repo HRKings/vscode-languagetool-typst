@@ -65,7 +65,7 @@
     "json": "^11.0.0",
     "mocha": "^11.7.5",
     "tree-sitter-cli": "^0.26.8",
-    "ts-loader": "^9.5.7",
+    "ts-loader": "^9.6.0",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
     "webpack": "^5.106.2",
