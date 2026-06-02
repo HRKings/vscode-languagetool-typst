@@ -5,7 +5,7 @@
     "": {
       "name": "languagetool-linter-typst",
       "dependencies": {
-        "@myriaddreamin/typst-ts-parser": "^0.7.0-rc2",
+        "@myriaddreamin/typst-ts-parser": "^0.7.0",
         "annotatedtext": "^1.2.1",
         "execa": "^9.6.1",
         "glob": "^13.0.6",
@@ -98,7 +98,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.9", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.0.3", "@jridgewell/sourcemap-codec": "^1.4.10" } }, "sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ=="],
 
-    "@myriaddreamin/typst-ts-parser": ["@myriaddreamin/typst-ts-parser@0.7.0-rc2", "", {}, "sha512-1sB//qwUA0R6fFFXOTXyD+Jgaiz4irfaV9plmHcg5iVGxLIW4meugFI18/jutr2zQhCfldnBQzn5z6afM2bujw=="],
+    "@myriaddreamin/typst-ts-parser": ["@myriaddreamin/typst-ts-parser@0.7.0", "", {}, "sha512-N9IYhmAVVpKEUuPXafc9rCwtEjrL9tIoGkcNQxH+GThROM0tYYuYVySQubj5HTFLJQoFw5+B/I3v3yhuHAygKQ=="],
 
     "@nodelib/fs.scandir": ["@nodelib/fs.scandir@2.1.5", "", { "dependencies": { "@nodelib/fs.stat": "2.0.5", "run-parallel": "^1.1.9" } }, "sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g=="],
 
